@@ -1,6 +1,6 @@
 import React from 'react';
 import {FlatList} from 'react-native';
-import CardView from './card_view';
+import CardView from './CardView';
 
 const FavouriteCardList = ({result}) => {
   return (

@@ -1,6 +1,6 @@
 import React, {useContext, useState} from 'react';
 import {Button, View, TextInput} from 'react-native';
-import {SearchHistoryContext} from '../blog/search_history_blog';
+import {SearchHistoryContext} from '../blog/SearchHistoryBlog';
 import page, {input} from '../styles/StyleSheet';
 import {useNavigation} from '@react-navigation/native';
 

@@ -1,6 +1,6 @@
 import React, {useState, useEffect, useLayoutEffect} from 'react';
 import {SafeAreaView, View, Text} from 'react-native';
-import movie from '../api/movie_api';
+import movie from '../api/MovieAPI';
 import CardViewList from '../components/CardViewList';
 import page, {font} from '../styles/StyleSheet';
 import {useNavigation} from '@react-navigation/native';

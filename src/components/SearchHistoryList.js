@@ -1,7 +1,7 @@
 import React, {useContext} from 'react';
 import {FlatList} from 'react-native';
-import {SearchHistoryContext} from '../blog/search_history_blog';
-import SearchHistoryCard from './search_history_card';
+import {SearchHistoryContext} from '../blog/SearchHistoryBlog';
+import SearchHistoryCard from './SearchHistoryCard';
 
 const SearchHistoryList = () => {
   const {state} = useContext(SearchHistoryContext);

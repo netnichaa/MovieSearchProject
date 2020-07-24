@@ -3,7 +3,7 @@ import page, {font} from '../styles/StyleSheet';
 import {SafeAreaView, View, Text, Image} from 'react-native';
 import {useNavigation} from '@react-navigation/native';
 import {TouchableHighlight} from 'react-native-gesture-handler';
-import {FavouriteContext} from '../blog/favourite_blog';
+import {FavouriteContext} from '../blog/FavouriteBlog';
 
 const MovieDetailsScreen = ({route}) => {
   const {title, description, uri, vote, date} = route.params.data ?? {

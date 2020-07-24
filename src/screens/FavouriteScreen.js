@@ -2,8 +2,8 @@ import React, {useContext, useLayoutEffect} from 'react';
 import page, {font} from '../styles/StyleSheet'
 import {SafeAreaView, View, Text} from 'react-native';
 import {useNavigation} from '@react-navigation/native';
-import { FavouriteContext } from '../blog/favourite_blog';
-import FavouriteCardList from '../components/favourite_card_list';
+import { FavouriteContext } from '../blog/FavouriteBlog';
+import FavouriteCardList from '../components/FavouriteCardList';
 
 const FavouriteScreen = () => {
   const navigation = useNavigation();

@@ -1,8 +1,8 @@
 import React, {useLayoutEffect} from 'react';
 import {SafeAreaView, Button} from 'react-native';
 import {useNavigation} from '@react-navigation/native';
-import SearchBar from '../components/search_bar';
-import SearchHistoryList from '../components/search_history_list';
+import SearchBar from '../components/SearchBar';
+import SearchHistoryList from '../components/SearchHistoryList';
 
 const SearchScreen = () => {
   const navigation = useNavigation();
